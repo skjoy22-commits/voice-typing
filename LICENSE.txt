@@ -1,0 +1,13 @@
+Voice Typing (ভয়েস টাইপিং) - Personal Use License
+
+Copyright (c) 2024
+
+This software is provided for personal use only. Redistribution or commercial use
+is not permitted without explicit permission.
+
+This application uses:
+- Sarvam AI API for speech-to-text (saarika:v2.5 model)
+- Google Web Speech API as fallback
+- Open-source libraries: sounddevice, pynput, Pillow, numpy, requests, tkinter
+
+All third-party libraries are used under their respective licenses.

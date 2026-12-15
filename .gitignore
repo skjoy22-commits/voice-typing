@@ -1,0 +1,28 @@
+# Secrets — never commit (contains live API keys)
+config.json
+config.json.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Build artifacts
+build/
+dist/
+Output/
+
+# Runtime state
+app.pid
+voice_typer.log
+voice_typer.log.*
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Test artifacts
+*.wav
+*.bmp
+tests/*result*.txt

@@ -1,0 +1,607 @@
+2026-11-25 20:35:12,104 WARNING no LIVE mic among candidates
+2026-11-25 20:35:26,070 INFO recording done: rms=0.0092 peak=0.0696 dur=13.8s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-25 20:35:26,503 INFO stt ok: lang=bn text='লিংডইন কিভাবে সংযুক্ত করব? আরেকটা বিষয়, আমি লিংডইন পেজ এবং আমার ব্যক্তিগত অ্যাকাউন্ট এর মাধ্যমে পরিচালনা করতে চাচ্ছি, এ'
+2026-11-25 20:44:31,731 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 20:44:31,793 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 20:44:31,793 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-25 20:44:31,793 WARNING no LIVE mic among candidates
+2026-11-25 20:44:36,836 INFO recording done: rms=0.0056 peak=0.0454 dur=5.0s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-25 20:44:37,061 INFO stt ok: lang=bn text='এখন করো যা করার দরকার।'
+2026-11-25 21:09:02,701 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 21:09:02,718 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 21:09:02,721 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-25 21:09:02,721 WARNING no LIVE mic among candidates
+2026-11-25 21:09:09,923 INFO recording done: rms=0.0038 peak=0.0417 dur=7.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-25 21:09:10,182 INFO stt ok: lang=bn text='এখন প্রশ্ন আমাদের আর কি কি বাকি রয়েছে?'
+2026-11-25 21:10:22,756 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 21:10:22,781 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 21:10:22,784 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-25 21:10:22,784 WARNING no LIVE mic among candidates
+2026-11-25 21:10:27,827 INFO recording done: rms=0.0051 peak=0.0453 dur=5.0s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-25 21:10:28,107 INFO stt ok: lang=bn text='আচ্ছা যেটা করা উচিত তুমি সেই কাজটি করা শুরু করে দাও।'
+2026-11-25 21:16:43,344 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 21:16:43,370 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 21:16:43,372 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-25 21:16:43,372 WARNING no LIVE mic among candidates
+2026-11-25 21:16:51,433 INFO recording done: rms=0.0072 peak=0.0954 dur=8.0s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-25 21:16:51,757 INFO stt ok: lang=bn text='এখন কি কাজ করা উচিত সেটা শুরু করো। মানে যে ভাগটা থাকে। আছে না?'
+2026-11-25 21:18:45,325 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 21:18:45,348 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-25 21:18:45,355 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-25 21:18:45,355 WARNING no LIVE mic among candidates
+2026-11-25 21:18:49,251 INFO recording done: rms=0.0078 peak=0.0672 dur=3.8s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-25 21:18:49,449 INFO stt ok: lang=bn text='এখন পরবর্তী কাজ শুরু করো।'
+2026-11-26 10:25:42,805 INFO === Voice Typing 1.0.0 starting (pid 23240) ===
+2026-11-26 10:25:44,279 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0003
+2026-11-26 10:25:45,430 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0003
+2026-11-26 10:25:46,602 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0004
+2026-11-26 10:25:47,762 INFO mic probe [Microphone (Logi C270 HD WebCam)] try4 rms=0.0001
+2026-11-26 10:25:47,985 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-11-26 10:25:47,987 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 10:25:47,987 WARNING no LIVE mic among candidates
+2026-11-26 10:25:48,964 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0006
+2026-11-26 10:25:50,134 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0080
+2026-11-26 10:25:50,142 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-11-26 10:25:50,143 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 10:25:50,143 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0080, sr 44100)
+2026-11-26 10:26:12,883 INFO recording done: rms=0.0063 peak=0.0777 dur=22.6s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 10:26:14,313 INFO stt ok: lang=bn text='কম্পিটিটর, আমি বলে মনে করি। আমি চাই তুমি আউটরিচ ফ্লো এই ফোল্ডারের ভিতরে ঢুকো। ঢুকে তারপরে তুমি রিসার্চ করো আমাদের কোথায়'
+2026-11-26 10:41:57,634 INFO recording done: rms=0.0113 peak=0.1501 dur=16.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 10:41:58,466 INFO stt ok: lang=bn text='এটা দিয়ে আমার দিয়ে গেছে, এটা নিয়ে আর কিছু দিইনি। ওয়ার্ম আপের যে সমস্যাগুলি রয়েছে, আমি চাচ্ছি এটা নিয়ে তুমি প্রথমেই কাজ ক'
+2026-11-26 10:57:54,413 ERROR microphone open failed
+Traceback (most recent call last):
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 974, in _session
+    stream = sd.InputStream(samplerate=sr, channels=1,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 1458, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 915, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 2837, in _check
+    raise PortAudioError(errormsg, err, hosterror_info)
+sounddevice.PortAudioError: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 10:57:54,461 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 10:57:54,475 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 10:57:54,476 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 10:57:54,476 WARNING no LIVE mic among candidates
+2026-11-26 10:58:35,733 INFO recording done: rms=0.0166 peak=0.5485 dur=41.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 10:58:35,735 INFO sarvam long audio (41.1s) -> 2 chunks
+2026-11-26 10:58:36,442 INFO sarvam chunk 1/2 done (22.1s)
+2026-11-26 10:58:37,035 INFO sarvam chunk 2/2 done (19.0s)
+2026-11-26 10:58:37,035 INFO stt ok: lang=bn text='এই ওয়ার্ম আপে আর কি কি কাজ করলে আরও বেটার ফলাফল পাওয়া যাবে কারণ হচ্ছে আমি চাচ্ছি যে আমার ইমেইল যেন কখনো স্প্যামে না যায় '
+2026-11-26 11:07:06,474 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:07:06,499 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:07:06,500 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 11:07:06,500 WARNING no LIVE mic among candidates
+2026-11-26 11:07:27,984 INFO recording done: rms=0.0098 peak=0.0846 dur=21.4s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 11:07:28,653 INFO stt ok: lang=bn text='এখানে যেভাবে সহজে কানেক্ট করার যে অপশনগুলো রয়েছে আমি আসলে চাচ্ছিলাম যে মাইক্রোসফট বা জিমেইলের অ্যাকাউন্ট যেন সহজে এভাবে'
+2026-11-26 11:25:47,314 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:25:47,328 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:25:47,329 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 11:25:47,329 WARNING no LIVE mic among candidates
+2026-11-26 11:25:57,428 INFO recording done: rms=0.0067 peak=0.0662 dur=10.0s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 11:25:57,780 INFO stt ok: lang=bn text='আমি তো কোনো change দেখতে পারছি না, একই রকম দেখতে পারতেছি। এ problem কি বুঝলাম না।'
+2026-11-26 11:39:40,908 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:39:40,920 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:39:40,935 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 11:39:40,935 WARNING no LIVE mic among candidates
+2026-11-26 11:39:50,932 INFO recording done: rms=0.0087 peak=0.0904 dur=9.9s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 11:39:52,359 INFO stt ok: lang=bn text='আচ্ছা, এখন তোমার কাছে প্রশ্ন হলো অ্যাকাউন্ট এবং ওয়ার্ম আপের কাজ কি সম্পূর্ণ শেষ হয়েছে নাকি আরও কিছু কাজ করা যেতে পারে?'
+2026-11-26 11:40:53,239 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:40:53,257 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:40:53,258 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 11:40:53,258 WARNING no LIVE mic among candidates
+2026-11-26 11:41:00,247 INFO recording done: rms=0.0203 peak=0.2578 dur=6.9s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 11:41:01,075 INFO stt ok: lang=bn text='আমার কথা হচ্ছে যা যা করার দরকার একটা পারফেক্ট একটা'
+2026-11-26 11:41:02,840 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:41:02,861 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 11:41:02,862 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 11:41:02,862 WARNING no LIVE mic among candidates
+2026-11-26 11:41:15,011 INFO recording done: rms=0.0112 peak=0.1247 dur=12.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 11:41:15,478 INFO stt ok: lang=bn text='ইঞ্জিনের ক্ষেত্রে যা যা করার দরকার যেমন আমার কম্পিটিটররা করেছে সো আমারও সেই লেভেলেই কাজ করতে হবে'
+2026-11-26 12:14:25,703 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 12:14:25,716 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 12:14:25,718 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 12:14:25,718 WARNING no LIVE mic among candidates
+2026-11-26 12:14:34,915 INFO recording done: rms=0.0106 peak=0.1006 dur=9.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 12:14:54,115 WARNING stt network attempt 1/3 failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-11-26 12:14:56,233 INFO stt ok: lang=bn text='এখন কি আর কোন কাজ রয়েছে ওয়ার্ম আপের? হ্যালো ওয়ালাইকুম আসসালাম কি অবস্থা? তো তো হোয়াটসঅ্যাপে পাই না।'
+2026-11-26 12:42:15,915 INFO === Voice Typing 1.0.0 starting (pid 6392) ===
+2026-11-26 12:42:17,469 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0000
+2026-11-26 12:42:18,703 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0000
+2026-11-26 12:42:19,915 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0003
+2026-11-26 12:42:21,124 INFO mic probe [Microphone (Logi C270 HD WebCam)] try4 rms=0.0001
+2026-11-26 12:42:21,388 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-11-26 12:42:21,394 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 12:42:21,394 WARNING no LIVE mic among candidates
+2026-11-26 12:43:48,858 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0021
+2026-11-26 12:43:48,866 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-11-26 12:43:48,867 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 12:43:48,867 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0021, sr 44100)
+2026-11-26 12:43:52,166 INFO recording done: rms=0.0035 peak=0.0409 dur=3.2s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 12:43:53,069 INFO stt ok: lang=bn text='এখন।'
+2026-11-26 12:44:01,854 INFO recording done: rms=0.0077 peak=0.0778 dur=7.3s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 12:44:02,237 INFO stt ok: lang=bn text='আর কোন কাজ বাকি রয়েছে কিনা এই ওয়ার্ম আপ এবং অ্যাকাউন্ট সেকশনে?'
+2026-11-26 12:44:50,787 INFO recording done: rms=0.0058 peak=0.0667 dur=6.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 12:44:51,430 INFO stt ok: lang=bn text='হ্যাঁ তাহলে তুমি এখন ক্যাম্পেইন ইঞ্জিনের কাজ শুরু করে দাও।'
+2026-11-26 12:52:45,713 INFO recording done: rms=0.0071 peak=0.0801 dur=16.5s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 12:52:46,381 INFO stt ok: lang=bn text='এই সেকশনে আমার কম্পিটিটররা যেভাবে কাজ করে আমাদের আর কতটুকু ইম্প্রুভমেন্ট হয়েছে বা কোথায় পিছিয়ে আছে আর যদি পিছিয়ে থাক'
+2026-11-26 12:57:48,919 INFO recording done: rms=0.0067 peak=0.0824 dur=12.3s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 12:57:49,501 INFO stt ok: lang=bn text='ক্যাম্পেইনের কাজ কি সম্পূর্ণ শেষ নাকি এখনো বাকি রয়েছে? যদি বাকি থাকে তাহলে করো আর না হলে পরবর্তী কাজের জন্য তৈরি করো।'
+2026-11-26 13:05:34,231 INFO recording done: rms=0.0055 peak=0.0822 dur=7.5s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 13:05:34,606 INFO stt ok: lang=bn text='তাহলে তুমি এই সেকশনের কাজ শুরু করো।'
+2026-11-26 13:10:06,165 INFO recording done: rms=0.0050 peak=0.0419 dur=12.7s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-26 13:10:06,689 INFO stt ok: lang=bn text='এই সেকশনের কাজ কি শেষ হয়েছে? যদি শেষ হয়ে থাকে তাহলে পরবর্তী কাজ করো আর যদি না হয়ে থাকে তাহলে এটা সম্পূর্ণ কমপ্লিট করো'
+2026-11-26 13:21:40,346 ERROR microphone open failed
+Traceback (most recent call last):
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 974, in _session
+    stream = sd.InputStream(samplerate=sr, channels=1,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 1458, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 915, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 2837, in _check
+    raise PortAudioError(errormsg, err, hosterror_info)
+sounddevice.PortAudioError: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:21:40,380 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:21:40,393 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:21:40,394 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 13:21:40,395 WARNING no LIVE mic among candidates
+2026-11-26 13:21:46,490 INFO recording done: rms=0.0060 peak=0.0749 dur=6.0s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 13:21:46,942 INFO stt ok: lang=bn text='এটার কি কাজ শেষ হয়ে গেছে নাকি কিছু বাকি আছে?'
+2026-11-26 13:23:09,825 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:23:09,849 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:23:09,851 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 13:23:09,851 WARNING no LIVE mic among candidates
+2026-11-26 13:23:20,450 INFO recording done: rms=0.0067 peak=0.0737 dur=10.5s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 13:23:20,875 INFO stt ok: lang=bn text='এই মুহূর্তে আমার জন্য যেটা দরকার তুমি সেই কাজটি করবে এবং দীর্ঘমেয়াদীর ক্ষেত্রে চিন্তা করে সবকিছুই করবে।'
+2026-11-26 13:44:58,156 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:44:58,185 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:44:58,186 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 13:44:58,186 WARNING no LIVE mic among candidates
+2026-11-26 13:45:22,392 INFO recording done: rms=0.0073 peak=0.0638 dur=24.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 13:45:23,245 INFO stt ok: lang=bn text='আচ্ছা এই পর্যায়ে আমার তোমার প্রতি কোশ্চেন সেটা হলো আমাদের মেইন টার্গেট কিন্তু ইমেইল মার্কেটিং তাই না? যেহেতু আমার টার্গ'
+2026-11-26 13:47:18,886 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:47:18,899 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:47:18,903 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 13:47:18,903 WARNING no LIVE mic among candidates
+2026-11-26 13:47:26,049 INFO recording done: rms=0.0043 peak=0.0403 dur=7.0s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 13:47:26,950 INFO stt ok: lang=bn text='আচ্ছা এখন আমাদের পরবর্তী কি কাজ করা উচিত তুমি সেই কাজ শুরু করো।'
+2026-11-26 13:51:45,853 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:51:45,870 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:51:45,871 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 13:51:45,871 WARNING no LIVE mic among candidates
+2026-11-26 13:51:59,718 INFO recording done: rms=0.0086 peak=0.0618 dur=13.8s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 13:52:00,727 INFO stt ok: lang=bn text='এখন আমাদের পরবর্তী সেকশন নিয়ে কাজ করা উচিত আর এইখানে আর কিছু বাকি রয়েছে কিনা সেটা সম্পূর্ণ করে এর পরবর্তী সেকশন নিয়ে '
+2026-11-26 13:55:20,701 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:55:20,717 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:55:20,718 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 13:55:20,718 WARNING no LIVE mic among candidates
+2026-11-26 13:55:28,277 INFO recording done: rms=0.0095 peak=0.0699 dur=7.5s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 13:55:28,731 INFO stt ok: lang=bn text='এই সেকশনে আর কাজ বাকি আছে কিনা যদি না হয় তাহলে পরের সেকশন শুরু করো। সে বিষয়ে বহনকারীদের কোন নির্দিষ্ট ঠিকানা।'
+2026-11-26 13:58:54,549 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:58:54,564 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:58:54,566 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 13:58:54,566 WARNING no LIVE mic among candidates
+2026-11-26 13:59:02,713 INFO recording done: rms=0.0053 peak=0.0491 dur=8.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 13:59:03,041 INFO stt ok: lang=bn text='এই সেকশনে আর কি কোনও কাজ বাকি আছে? যদি থাকে তাহলে এর সম্পূর্ণ কাজটি শেষ করো।'
+2026-11-26 13:59:53,122 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:59:53,143 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 13:59:53,144 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 13:59:53,144 WARNING no LIVE mic among candidates
+2026-11-26 14:00:04,100 INFO recording done: rms=0.0049 peak=0.0475 dur=10.8s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 14:00:04,556 INFO stt ok: lang=bn text='এর কাজ কি সম্পূর্ণ শেষ হয়েছে নাকি এখনো বাকি রয়েছে? যদি বাকি থাকে তাহলে এটার কাজ তো করতে হবে, এটা শেষ করতে হবে।'
+2026-11-26 14:04:20,193 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:04:20,213 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:04:20,214 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 14:04:20,214 WARNING no LIVE mic among candidates
+2026-11-26 14:04:29,616 INFO recording done: rms=0.0049 peak=0.0475 dur=9.3s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 14:04:29,981 INFO stt ok: lang=bn text='এখন তাহলে প্রথমে যে কোশ্চেনটা করেছিলাম আমি আবার করি এর অ্যানসার এখন কি সেটা আমাকে জানাও'
+2026-11-26 14:05:31,562 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:05:31,591 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:05:31,592 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 14:05:31,592 WARNING no LIVE mic among candidates
+2026-11-26 14:05:47,383 INFO recording done: rms=0.0052 peak=0.0482 dur=15.7s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 14:05:47,929 INFO stt ok: lang=bn text='এখন তাহলে আমাদের কম্পিটিটরদের দিকে মনোযোগ করা উচিত এবং তারা কোথায় কোথায় এগিয়ে সেসব বিষয় নিয়ে আমাদের স্টেপ বাই স্টেপ'
+2026-11-26 14:14:10,459 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:14:10,506 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:14:10,508 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 14:14:10,508 WARNING no LIVE mic among candidates
+2026-11-26 14:14:15,909 INFO recording done: rms=0.0040 peak=0.0315 dur=5.3s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 14:14:16,233 INFO stt ok: lang=bn text='আচ্ছা ঠিক আছে তাহলে দ্বিতীয় ধাপের কাজ শুরু করো।'
+2026-11-26 14:24:47,473 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:24:47,495 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:24:47,498 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 14:24:47,498 WARNING no LIVE mic among candidates
+2026-11-26 14:24:51,731 INFO recording done: rms=0.0041 peak=0.0405 dur=4.2s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 14:24:52,042 INFO stt ok: lang=bn text='হ্যাঁ এখন তৃতীয়টি শুরু করো।'
+2026-11-26 14:27:16,566 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:27:16,589 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:27:16,591 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 14:27:16,591 WARNING no LIVE mic among candidates
+2026-11-26 14:27:21,793 INFO recording done: rms=0.0048 peak=0.0436 dur=5.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 14:27:22,054 INFO stt ok: lang=bn text='সমস্যা কি এরর আসছে কেন? কাজ শুরু করো।'
+2026-11-26 14:49:15,966 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:49:15,980 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-26 14:49:15,981 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-26 14:49:15,981 WARNING no LIVE mic among candidates
+2026-11-26 14:49:45,234 INFO recording done: rms=0.0082 peak=0.1862 dur=29.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-26 14:49:45,236 INFO sarvam long audio (29.1s) -> 2 chunks
+2026-11-26 14:49:46,144 INFO sarvam chunk 1/2 done (27.6s)
+2026-11-26 14:49:46,914 INFO sarvam chunk 2/2 done (1.6s)
+2026-11-26 14:49:46,915 INFO stt ok: lang=bn text='আমি চাই তুমি আবার এই সম্পূর্ণ অডিট শুরু করো। এখানে যা যা রয়েছে আমার সফটওয়্যারের ভিতরে সমস্ত কিছু ভালোভাবে অডিট করো এবং'
+2026-11-27 06:53:03,533 INFO === Voice Typing 1.0.0 starting (pid 28240) ===
+2026-11-27 06:53:04,989 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0001
+2026-11-27 06:53:06,170 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0010
+2026-11-27 06:53:07,362 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0016
+2026-11-27 06:53:07,385 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-11-27 06:53:07,386 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 06:53:07,386 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0016, sr 44100)
+2026-11-27 06:53:56,677 INFO recording done: rms=0.0043 peak=0.0370 dur=16.9s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 06:53:58,059 INFO stt ok: lang=bn text='এখানে আমি একটা ভিপিএস অ্যাকাউন্ট খুলেছি এটা হচ্ছে ফ্রি তো আমি বলবো যে তুমি এটা ভালোভাবে দেখো এবং আমাকে নির্দেশনা দাও আমি'
+2026-11-27 07:00:26,305 INFO recording done: rms=0.0038 peak=0.0320 dur=7.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:00:26,689 INFO stt ok: lang=bn text='জিপ ফাইল তৈরি করতে যেয়ে এই সমস্যাটার সম্মুখীন হচ্ছে এটার সমাধান দাও।'
+2026-11-27 07:06:33,179 INFO === Voice Typing 1.0.0 starting (pid 29616) ===
+2026-11-27 07:06:34,953 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0002
+2026-11-27 07:06:36,170 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0002
+2026-11-27 07:06:37,356 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0000
+2026-11-27 07:06:38,541 INFO mic probe [Microphone (Logi C270 HD WebCam)] try4 rms=0.0000
+2026-11-27 07:06:38,766 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-11-27 07:06:38,767 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 07:06:38,767 WARNING no LIVE mic among candidates
+2026-11-27 07:06:43,571 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0006
+2026-11-27 07:06:44,726 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0027
+2026-11-27 07:06:44,732 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-11-27 07:06:44,733 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 07:06:44,734 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0027, sr 44100)
+2026-11-27 07:06:50,614 INFO recording done: rms=0.0021 peak=0.0126 dur=5.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:06:51,574 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0016
+2026-11-27 07:06:51,580 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-11-27 07:06:51,580 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 07:06:51,580 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0016, sr 44100)
+2026-11-27 07:07:07,803 INFO recording done: rms=0.0034 peak=0.0239 dur=13.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:07:08,946 INFO stt ok: lang=bn text='তুমি বলছো যে এখন লোকাল সার্ভার আবার চালু আছে। আমি ঢুকে দেখলাম লোকাল সার্ভার চলছে না আগে যেভাবে চলতো।'
+2026-11-27 07:10:18,732 INFO recording done: rms=0.0027 peak=0.0294 dur=25.9s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:10:19,663 INFO stt ok: lang=bn text='এখন আরেকটি ঝামেলায় পড়লাম। সেটা হলো যে আমি যখন সার্ভারে ঢুকলাম এবং নিউ অ্যাপে ক্লিক করছি, এখানে দুটো অপশন আসছে। একটা হচ'
+2026-11-27 07:11:47,064 INFO recording done: rms=0.0031 peak=0.0236 dur=6.7s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:11:47,379 INFO stt ok: lang=bn text='কিন্তু আবার প্রজেক্টে ক্লিক করলে সেটা কিন্তু আবার ওপেন হচ্ছে।'
+2026-11-27 07:14:07,958 INFO recording done: rms=0.0031 peak=0.0229 dur=15.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:14:08,587 INFO stt ok: lang=bn text='না এখানে আমার কোন সার্ভার ওপেন করা বা কিছু নাই কারণ হচ্ছে এটা আমি একেবারে নতুন একাউন্ট খুলেছি আমার মনে হয় এটার অন্য কোন'
+2026-11-27 07:21:58,492 INFO recording done: rms=0.0024 peak=0.0212 dur=14.7s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:21:59,016 INFO stt ok: lang=bn text='তুমি পুরা পৃথিবী রিসার্চ করে দেখো তো এমন কোন ফ্রি বিপিএস আছে কিনা যেখানে সহজে অ্যাকাউন্ট তৈরি করে চালানো যায়'
+2026-11-27 07:33:36,524 INFO recording done: rms=0.0039 peak=0.0259 dur=5.7s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:33:36,853 INFO stt ok: lang=bn text='তুমি যা যা লিখেছো সবকটাই দিয়েছি কিন্তু এই দেখাচ্ছে।'
+2026-11-27 07:49:40,315 INFO recording done: rms=0.0040 peak=0.0425 dur=9.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:49:40,743 INFO stt ok: lang=bn text='এটা তো এখন ডেমো অবস্থায় আছে এটাকে পুরোপুরি অপারেশনাল অবস্থায় নিয়ে যাও।'
+2026-11-27 07:50:19,784 INFO recording done: rms=0.0051 peak=0.0517 dur=32.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 07:50:19,784 INFO sarvam long audio (32.8s) -> 2 chunks
+2026-11-27 07:50:20,646 INFO sarvam chunk 1/2 done (24.6s)
+2026-11-27 07:50:21,034 INFO sarvam chunk 2/2 done (8.2s)
+2026-11-27 07:50:21,034 INFO stt ok: lang=bn text='আরেকটা গুরুত্বপূর্ণ বিষয় তোমাকে বলবো সেটা হচ্ছে যখন আমার কোন ক্লায়েন্ট লগইন করবে এবং তার সার্ভিস অনুযায়ী তাকে সমস্ত ক'
+2026-11-27 08:08:33,641 INFO recording done: rms=0.0058 peak=0.0646 dur=37.2s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:08:33,645 INFO sarvam long audio (37.2s) -> 2 chunks
+2026-11-27 08:08:34,858 INFO sarvam chunk 1/2 done (27.1s)
+2026-11-27 08:08:35,895 INFO sarvam chunk 2/2 done (10.2s)
+2026-11-27 08:08:35,896 INFO stt ok: lang=bn text='আমি চাই লগইনের যে ফাংশনটা তুমি এটা ঠিক করো, সাইন আপ এবং তারপরে লগইন। এই দুইটা বিষয়টা তুমি ঠিকঠাক করো। আমার মনে হচ্ছে এখ'
+2026-11-27 08:13:04,683 INFO recording done: rms=0.0060 peak=0.0587 dur=17.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:13:05,298 INFO stt ok: lang=bn text='যারা সাইন আপ করবে তাদের যে মেইল দিয়ে তারা সাইন আপ করবে সেই মেইলে যেন ভেরিফিকেশন ভেরিফিকেশন কোড যায় তার ব্যবস্থা করতে হ'
+2026-11-27 08:18:19,134 INFO recording done: rms=0.0048 peak=0.0294 dur=8.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:18:19,609 INFO stt ok: lang=bn text='আচ্ছা কোথায় আমি তো সাইন আপ করার সময় মানে আমি কোন কোড পাচ্ছি না আমার ইমেইলে কোন কোড আসে নাই'
+2026-11-27 08:28:48,144 INFO recording done: rms=0.0030 peak=0.0259 dur=3.9s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:28:48,347 INFO stt ok: lang=bn text='আমি আসলে এই'
+2026-11-27 08:28:56,608 INFO recording done: rms=0.0050 peak=0.0264 dur=4.5s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:28:56,906 INFO stt ok: lang=bn text='যেহেতু নির্দেশনা দিলে আমি আসলে বুঝতেছি না আমাকে স্টেপ বাই স্টেপ।'
+2026-11-27 08:29:09,359 INFO recording done: rms=0.0046 peak=0.0463 dur=9.6s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:29:09,722 INFO stt ok: lang=bn text='বলো এবং আমি সেটা ফলো করে সমাধানটা করতে চাই আমি আসলে 100% কিছু বুঝতেছি না।'
+2026-11-27 08:33:35,049 INFO recording done: rms=0.0047 peak=0.0521 dur=7.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:33:35,435 INFO stt ok: lang=bn text='এখানে সোর্স লেখার যে তুমি যে এইচটিএমএল কোড দিয়েছো এর লেখার কোনো অপশনই নাই।'
+2026-11-27 08:39:43,819 INFO recording done: rms=0.0044 peak=0.0297 dur=5.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:39:44,125 INFO stt ok: lang=bn text='প্রতিটা ফর্মে কি কি লিখতে হবে আমাকে বলে দাও।'
+2026-11-27 08:40:18,235 INFO recording done: rms=0.0038 peak=0.0473 dur=13.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:40:18,766 INFO stt ok: lang=bn text='আমার এখানে প্রশ্ন রয়েছে সেটা হলো যে আমি ছাড়া তো আমার অনেকেই এখানে সাইন আপ করবে তাই না তো সবার ইমেল তো একই হবে না তাহলে'
+2026-11-27 08:47:24,255 INFO recording done: rms=0.0054 peak=0.0575 dur=10.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 08:47:24,678 INFO stt ok: lang=bn text='ভালো খবর যে তোমার কোড আসছে কিন্তু আমি সাথে সাথে পোস্ট করার পর সে এই মেসেজটি পাঠাচ্ছে।'
+2026-11-27 09:26:40,062 INFO recording done: rms=0.0059 peak=0.0596 dur=29.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 09:26:40,068 INFO sarvam long audio (29.4s) -> 2 chunks
+2026-11-27 09:26:50,127 WARNING stt network attempt 1/3 failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-27 09:26:51,130 INFO sarvam long audio (29.4s) -> 2 chunks
+2026-11-27 09:26:53,688 INFO sarvam chunk 1/2 done (26.6s)
+2026-11-27 09:26:53,901 INFO sarvam chunk 2/2 done (2.7s)
+2026-11-27 09:26:53,901 INFO stt ok: lang=bn text='হ্যাঁ কাজ হয়েছে। এখন নতুন আরেকটি সমস্যা ক্রিয়েট হয়েছে, সেটা হচ্ছে প্রথমবার তো সাইন আপ করার পর কোডিং এর মাধ্যমে মানে ক'
+2026-11-27 09:31:45,297 INFO recording done: rms=0.0055 peak=0.0453 dur=8.0s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 09:31:45,738 INFO stt ok: lang=bn text='না একই রকম সমস্যা তুমি যা বলেছিলে সেভাবে কাজ করেছি কিন্তু তারপরেও এর সমাধান হয়নি'
+2026-11-27 09:35:52,678 INFO recording done: rms=0.0059 peak=0.0518 dur=9.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 09:35:53,219 INFO stt ok: lang=bn text='দেখো, আমি সবকিছুই করেছি কিন্তু একই রকমই আসতেছে। কোন কোড আসছে না, শুধু লিংকের কথা বলছে।'
+2026-11-27 09:38:11,354 INFO recording done: rms=0.0052 peak=0.0590 dur=14.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 09:38:12,139 INFO stt ok: lang=bn text='হ্যাঁ ভালো সংবাদ যে এখন কাজ করেছে কিন্তু আরেকটা প্রবলেম সেটা হচ্ছে ওইখানে যে বক্সে কোড দিতে বলা হয়েছে সেখানে কিন্তু এখন'
+2026-11-27 09:40:58,506 INFO recording done: rms=0.0047 peak=0.0629 dur=28.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 09:40:58,510 INFO sarvam long audio (28.4s) -> 2 chunks
+2026-11-27 09:41:00,099 INFO sarvam chunk 1/2 done (27.2s)
+2026-11-27 09:41:00,346 INFO sarvam chunk 2/2 done (1.1s)
+2026-11-27 09:41:00,346 INFO stt ok: lang=bn text='ধন্যবাদ। এখন আমার তোমার কাছে প্রশ্ন হলো যে আমাদের এই যে সফটওয়্যারটি এখন কোন অবস্থায় রয়েছে এবং এর ভিতরে কোন বাগ খুঁজে '
+2026-11-27 18:37:45,375 INFO === Voice Typing 1.0.0 starting (pid 34424) ===
+2026-11-27 18:37:46,938 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0002
+2026-11-27 18:37:48,120 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0000
+2026-11-27 18:37:49,304 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0004
+2026-11-27 18:37:50,489 INFO mic probe [Microphone (Logi C270 HD WebCam)] try4 rms=0.0003
+2026-11-27 18:37:50,712 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-11-27 18:37:50,713 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 18:37:50,714 WARNING no LIVE mic among candidates
+2026-11-27 18:37:51,704 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0010
+2026-11-27 18:37:52,815 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0038
+2026-11-27 18:37:52,825 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-11-27 18:37:52,826 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 18:37:52,826 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0038, sr 44100)
+2026-11-27 18:38:08,990 INFO recording done: rms=0.0038 peak=0.0498 dur=16.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 18:38:10,543 INFO stt ok: lang=bn text='আছে আমি প্রশ্ন করছি এবং আমি আসলে সদুত্তর চাই সেটা হচ্ছে আমার এই অ্যাপসটি মোবাইল ফ্রেন্ডলি কতটুকু'
+2026-11-27 18:38:18,937 INFO recording done: rms=0.0004 peak=0.0128 dur=8.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 18:38:19,848 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0025
+2026-11-27 18:38:19,867 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-11-27 18:38:19,869 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 18:38:19,869 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0025, sr 44100)
+2026-11-27 18:38:23,335 INFO recording done: rms=0.0037 peak=0.0247 dur=3.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 18:38:23,699 INFO stt ok: lang=bn text='পরিস্থিতি আমরা পর্যালোচনা করতে পারি এই পদে এবং ক্যামেরা।'
+2026-11-27 18:39:48,173 INFO recording done: rms=0.0044 peak=0.0479 dur=7.2s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 18:39:49,118 INFO stt ok: lang=bn text='আমি যে এটাকে তুমি 100% হিসাবে তৈরি করো।'
+2026-11-27 18:57:51,710 INFO recording done: rms=0.0059 peak=0.0936 dur=40.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 18:57:51,718 INFO sarvam long audio (40.1s) -> 2 chunks
+2026-11-27 18:57:52,413 INFO sarvam chunk 1/2 done (22.4s)
+2026-11-27 18:57:53,259 INFO sarvam chunk 2/2 done (17.7s)
+2026-11-27 18:57:53,259 INFO stt ok: lang=bn text='আমি চাচ্ছি আরও সুন্দরভাবে এটাকে কাস্টমাইজ করা হোক। মোবাইল ভার্সনের জন্য আমি চাই যে তুমি ভালো একটি প্রফেশনাল ডিজাইন তৈরি '
+2026-11-27 19:04:58,309 INFO recording done: rms=0.0038 peak=0.0351 dur=7.5s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 19:04:59,161 INFO stt ok: lang=bn text='আচ্ছা আমার এই সফটওয়্যারটিকে আরও আকর্ষণীয় করা যায় কিনা'
+2026-11-27 19:05:18,309 INFO recording done: rms=0.0050 peak=0.0472 dur=4.0s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 19:05:18,674 INFO stt ok: lang=bn text='কম্পিউটারের জন্য।'
+2026-11-27 19:05:24,745 INFO recording done: rms=0.0041 peak=0.0724 dur=4.0s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-27 19:05:24,979 INFO stt ok: lang=bn text='এবং Mac'
+2026-11-27 20:44:46,940 ERROR microphone open failed
+Traceback (most recent call last):
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 974, in _session
+    stream = sd.InputStream(samplerate=sr, channels=1,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 1458, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 915, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\sounddevice.py", line 2837, in _check
+    raise PortAudioError(errormsg, err, hosterror_info)
+sounddevice.PortAudioError: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:44:46,981 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:44:46,995 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:44:46,998 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 20:44:46,998 WARNING no LIVE mic among candidates
+2026-11-27 20:45:00,099 INFO recording done: rms=0.0059 peak=0.0479 dur=13.0s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-27 20:45:19,394 WARNING stt network attempt 1/3 failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-11-27 20:45:21,427 INFO stt ok: lang=bn text='এখন তোমার কাজ হচ্ছে যে বাঘ তুমি খুঁজে পেয়েছো সম্পূর্ণ সেগুলোকে ঠিকঠাক করে সুরক্ষিত কর।'
+2026-11-27 20:45:38,350 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:45:38,369 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:45:38,370 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 20:45:38,371 WARNING no LIVE mic among candidates
+2026-11-27 20:46:05,276 INFO recording done: rms=0.0080 peak=0.0929 dur=26.8s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-27 20:46:05,937 INFO stt ok: lang=bn text='যেহেতু একটা সার্চ প্রজেক্ট। তো এখন তোমার কাজ হচ্ছে আমি একজন এডমিন, তাই না? তো আমি আসলে কাদের কাছে বিক্রি করতেছি এবং কারা'
+2026-11-27 20:46:16,836 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:46:16,853 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:46:16,853 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 20:46:16,853 WARNING no LIVE mic among candidates
+2026-11-27 20:46:18,795 INFO recording done: rms=0.0089 peak=0.0999 dur=1.9s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-27 20:46:18,985 INFO stt ok: lang=bn text='শ্বাস।'
+2026-11-27 20:47:33,182 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:47:33,201 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:47:33,203 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 20:47:33,203 WARNING no LIVE mic among candidates
+2026-11-27 20:47:40,407 INFO recording done: rms=0.0087 peak=0.0759 dur=7.1s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-27 20:47:40,674 INFO stt ok: lang=bn text='আমি চাচ্ছি এখন তুমি অ্যাডমিন ইন্টার।'
+2026-11-27 20:47:47,228 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:47:47,245 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:47:47,246 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 20:47:47,246 WARNING no LIVE mic among candidates
+2026-11-27 20:47:52,233 INFO recording done: rms=0.0068 peak=0.0840 dur=4.9s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-27 20:47:52,421 INFO stt ok: lang=bn text='ইন্টারফেস তৈরি করবে।'
+2026-11-27 20:54:08,492 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:54:08,508 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:54:08,509 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 20:54:08,509 WARNING no LIVE mic among candidates
+2026-11-27 20:54:42,963 INFO recording done: rms=0.0090 peak=0.1043 dur=34.4s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-27 20:54:42,966 INFO sarvam long audio (34.4s) -> 2 chunks
+2026-11-27 20:54:43,702 INFO sarvam chunk 1/2 done (25.1s)
+2026-11-27 20:54:44,076 INFO sarvam chunk 2/2 done (9.2s)
+2026-11-27 20:54:44,076 INFO stt ok: lang=bn text='তুমি যেটা করেছো আমি সেটা বলি নাই। আমি চাই তুমি এটা সম্পূর্ণভাবে ডিলিট করো। আমি তোমাকে বলেছি যে অ্যাডমিন ইন্টারফেস। অ্যাড'
+2026-11-27 20:58:42,640 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:58:42,664 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 20:58:42,665 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 20:58:42,665 WARNING no LIVE mic among candidates
+2026-11-27 20:58:48,167 INFO recording done: rms=0.0075 peak=0.0754 dur=5.4s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-27 20:58:48,400 INFO stt ok: lang=bn text='2 নম্বর, আমি আসলে সমস্ত কিছুই দেখতে চাই।'
+2026-11-27 21:10:28,644 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 21:10:28,668 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'DirectSound error' [Windows DirectSound error -2005401480]
+2026-11-27 21:10:28,669 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-27 21:10:28,669 WARNING no LIVE mic among candidates
+2026-11-27 21:10:54,264 INFO recording done: rms=0.0056 peak=0.0879 dur=25.5s dev=Microphone (Logi C270 HD WebCam) sr=16000
+2026-11-27 21:10:55,068 INFO stt ok: lang=bn text='আমি আরও কিছু ফিচার চাচ্ছি যেটা কিনা আমার জন্য খুবই দরকার। আমি এখন বলতে পারতেছি না কি ফিচারগুলো দরকার। বাট যে ফিচারগুলো ব'
+2026-11-28 09:37:17,260 INFO === Voice Typing 1.0.0 starting (pid 22624) ===
+2026-11-28 09:37:19,530 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0000
+2026-11-28 09:37:20,784 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0000
+2026-11-28 09:37:22,022 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0048
+2026-11-28 09:37:22,061 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-11-28 09:37:22,062 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-28 09:37:22,062 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0048, sr 44100)
+2026-11-28 09:37:41,465 INFO recording done: rms=0.0086 peak=0.0760 dur=15.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:37:42,746 INFO stt ok: lang=bn text='একটা বিষয় তোমাকে বলা উচিত সেটা হচ্ছে আমি কিন্তু এখানে দেখতে পাচ্ছি না আমি মানে আমার কয়টা সাবস্ক্রিপশন সেল হলো কোন কোন'
+2026-11-28 09:38:09,409 INFO recording done: rms=0.0101 peak=0.1696 dur=14.6s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:38:09,962 INFO stt ok: lang=bn text='এখানে তো মিসিং রয়েছে কিছু তথ্য যেমন হচ্ছে আমার কয়টা সাবস্ক্রিপশন বিক্রি হলো তারপরে তারা কি কি প্যাকেজ নিল যে আমার যে ত'
+2026-11-28 09:38:22,901 INFO recording done: rms=0.0098 peak=0.1049 dur=8.8s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:38:23,297 INFO stt ok: lang=bn text='এই সমস্ত তথ্য তো আমার দরকার এবং এর পাশাপাশি আরও কি কি আসলে একটা ওনার'
+2026-11-28 09:39:16,657 INFO recording done: rms=0.0106 peak=0.2134 dur=31.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:39:16,660 INFO sarvam long audio (31.1s) -> 2 chunks
+2026-11-28 09:39:17,513 INFO sarvam chunk 1/2 done (25.0s)
+2026-11-28 09:39:17,804 INFO sarvam chunk 2/2 done (6.0s)
+2026-11-28 09:39:17,804 INFO stt ok: lang=bn text='কোম্পানি বা যারা আসলে একটা সার্চ প্রজেক্ট চালায় তাদের আর কি কি তথ্য দরকার রয়েছে সে সমস্ত তথ্য তুমি সংযুক্ত করো আমার মন'
+2026-11-28 09:39:48,174 INFO recording done: rms=0.0085 peak=0.0999 dur=12.6s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:39:48,689 INFO stt ok: lang=bn text='একটা কোম্পানি যারা সাস প্রজেক্ট চালায় তাদের আর কি কি তথ্য আসলে থাকা উচিত? আমি চাই তুমি সেগুলো গবেষণা করে বের করে সেটা অ'
+2026-11-28 09:46:13,380 INFO recording done: rms=0.0067 peak=0.0892 dur=44.9s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:46:13,380 INFO sarvam long audio (44.9s) -> 2 chunks
+2026-11-28 09:46:14,426 INFO sarvam chunk 1/2 done (25.3s)
+2026-11-28 09:46:15,229 INFO sarvam chunk 2/2 done (19.6s)
+2026-11-28 09:46:15,229 INFO stt ok: lang=bn text='এখন তুমি এখানে দিয়ে দাও এপিআই কি সংযুক্তের যে লিংক রয়েছে বা যে এপিআই কি সংযুক্তের যে বিষয়গুলো রয়েছে সেটা কিন্তু এখানে না'
+2026-11-28 09:52:48,400 INFO recording done: rms=0.0095 peak=0.1034 dur=18.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:52:49,222 INFO stt ok: lang=bn text='আমি বলেছি যে ওপেন এআই ক্যাপাবিলিটি এবং অ্যানথ্রোপিক ক্যাপাবিলিটি এই দুইটা মানে ওপেন এআই শুধু না আমি ওপেন এআই রিলেটেড যে '
+2026-11-28 09:53:10,498 INFO recording done: rms=0.0109 peak=0.1328 dur=17.5s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:53:11,281 INFO stt ok: lang=bn text='আমি শুধু বলি না ওপেন এআই, আমি বলেছি ওপেন এআই ক্যাপাবিলিটি। মানে যারা ওপেন এআই এর যে সমস্ত এপিআই কি কাজ করে সব যেগুলো আদা'
+2026-11-28 09:53:22,976 INFO recording done: rms=0.0084 peak=0.0946 dur=6.3s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 09:53:23,380 INFO stt ok: lang=bn text='আর অ্যানথ্রোপিক, অ্যানথ্রোপিকের জায়গায় অ্যানথ্রোপিক, ওটা তো একটাই। ওটা নিয়ে সমস্যা নেই।'
+2026-11-28 17:43:12,294 INFO === Voice Typing 1.0.0 starting (pid 21848) ===
+2026-11-28 17:43:14,592 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0000
+2026-11-28 17:43:15,817 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0000
+2026-11-28 17:43:17,043 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0000
+2026-11-28 17:43:18,215 INFO mic probe [Microphone (Logi C270 HD WebCam)] try4 rms=0.0005
+2026-11-28 17:43:18,483 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-11-28 17:43:18,485 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-28 17:43:18,485 WARNING no LIVE mic among candidates
+2026-11-28 17:43:19,485 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0013
+2026-11-28 17:43:19,507 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-11-28 17:43:19,509 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-11-28 17:43:19,509 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0013, sr 44100)
+2026-11-28 17:43:48,902 INFO recording done: rms=0.0063 peak=0.0777 dur=29.2s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 17:43:48,906 INFO sarvam long audio (29.2s) -> 2 chunks
+2026-11-28 17:43:51,411 INFO sarvam chunk 1/2 done (27.7s)
+2026-11-28 17:43:51,636 INFO sarvam chunk 2/2 done (1.6s)
+2026-11-28 17:43:51,636 INFO stt ok: lang=bn text='তোমার কাছে এখন প্রশ্ন হলো আমাদের যে প্যাকেজ রয়েছে যে চারটা প্যাকেজ তার একটিভ আছে কিনা মানে আমি বা আমার সাবস্ক্রিপশন যার'
+2026-11-28 17:45:32,795 INFO recording done: rms=0.0075 peak=0.0805 dur=5.2s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-11-28 17:45:33,167 INFO stt ok: lang=bn text='তাহলে যে কাজগুলো করা লাগবে সে কাজগুলো করে ফেলো।'
+2026-12-10 22:55:16,759 INFO === Voice Typing 1.0.0 starting (pid 21168) ===
+2026-12-10 22:55:18,326 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0003
+2026-12-10 22:55:19,520 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0002
+2026-12-10 22:55:20,715 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0004
+2026-12-10 22:55:21,905 INFO mic probe [Microphone (Logi C270 HD WebCam)] try4 rms=0.0006
+2026-12-10 22:55:22,132 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-12-10 22:55:22,133 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-10 22:55:22,133 WARNING no LIVE mic among candidates
+2026-12-10 22:55:23,117 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0019
+2026-12-10 22:55:23,123 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-12-10 22:55:23,125 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-10 22:55:23,125 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0019, sr 44100)
+2026-12-10 22:55:27,353 INFO recording done: rms=0.0041 peak=0.0385 dur=4.2s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-10 22:55:29,038 INFO stt ok: lang=bn text='আমি জানতে চাই।'
+2026-12-10 22:55:43,161 INFO recording done: rms=0.0055 peak=0.0459 dur=7.0s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-10 22:55:45,296 INFO stt ok: lang=bn text='তোমার ভিতরে কি কি ধরনের স্কিল রয়েছে সেগুলো আমাকে শো করো।'
+2026-12-10 23:22:11,180 INFO recording done: rms=0.0057 peak=0.0636 dur=19.3s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-10 23:22:16,365 INFO stt ok: lang=bn text='আমি চাই তুমি আমি এখন বর্তমানে ক্লড কোড এজেন্টা সক্রিয় করেছি এখন আমাদের কাছে যে সমস্ত স্কিল রয়েছে তুমি অলরেডি।'
+2026-12-10 23:22:41,638 INFO recording done: rms=0.0080 peak=0.0808 dur=14.2s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-10 23:22:46,075 INFO stt ok: lang=bn text='ক্লড কোডের স্কিল রেডি করে রেখেছিলা, আমি চাই তুমি সেগুলি সংযুক্ত করে দাও আমার এই ক্লড কোড এজেন্সি এজেন্টের সাথে।'
+2026-12-11 00:54:19,715 INFO recording done: rms=0.0071 peak=0.0681 dur=12.0s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 00:54:29,783 WARNING stt network attempt 1/3 failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-12-11 00:54:35,059 INFO stt ok: lang=bn text='যেগুলো বেসিক্যালি আমার এই এজেন্টের জন্য দরকার আমি সেইগুলোই চাচ্ছি।'
+2026-12-11 00:55:05,473 INFO recording done: rms=0.0068 peak=0.0653 dur=21.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 00:55:11,937 INFO stt ok: lang=bn text='আমি চাই তুমি এটা ভালোভাবে রিসার্চ করো এবং তুমি দেখো যে ক্লড কোড যে এজেন্ট রয়েছে এইখানে কোন এমসিপি গুলা আসলেই প্রয়োজন আ'
+2026-12-11 01:01:56,084 INFO recording done: rms=0.0088 peak=0.0759 dur=8.6s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 01:01:58,561 INFO stt ok: lang=bn text='তোমার এখানে এমসিপি কোনগুলো সংযুক্ত করা হয়েছে?'
+2026-12-11 01:16:16,633 INFO recording done: rms=0.0105 peak=0.0870 dur=8.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 01:16:19,092 INFO stt ok: lang=bn text='তুমি এখন কি বলবে? কারণ এটা তো কাজ করে নাই।'
+2026-12-11 01:29:19,983 INFO recording done: rms=0.0090 peak=0.0599 dur=4.3s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 01:29:21,417 INFO stt ok: lang=bn text='এখনো তো কাজ হয়নি কী বলো তুমি'
+2026-12-11 01:46:06,846 INFO recording done: rms=0.0075 peak=0.0594 dur=16.4s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 01:46:11,798 INFO stt ok: lang=bn text='আমি এখানে তোমাকে শুধু বোঝাতে চেয়েছি যে আমার ক্লট কোডে এমসিপি সার্ভার নাই। আমি ক্লিনের কথা বলি নাই। তো ক্লিন নিয়ে তোমার'
+2026-12-11 02:01:30,179 INFO recording done: rms=0.0052 peak=0.0464 dur=14.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 02:01:36,008 INFO stt ok: lang=bn text='তোমার কাছে বর্তমানে কী রকমের স্কিল রয়েছে এবং এর মাধ্যমে তুমি কী কী করতে পারবে আর এগুলো কি অটোমেটিক্যালি না কী তোমাকে বু'
+2026-12-11 05:33:18,859 INFO recording done: rms=0.0062 peak=0.0522 dur=9.2s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 05:33:22,296 INFO stt ok: lang=bn text='না আমি চাচ্ছি অটোমেটিক্যালি বুঝতে পারবে যে তার কোন এমসিপি চালু করা লাগবে'
+2026-12-11 05:33:28,775 INFO recording done: rms=0.0044 peak=0.0248 dur=4.3s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 05:33:30,340 INFO stt ok: lang=bn text='আমি চাই তুমি এভাবেই সেটআপ করে নাও।'
+2026-12-11 16:37:18,800 INFO === Voice Typing 1.0.0 starting (pid 28680) ===
+2026-12-11 16:37:20,535 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0001
+2026-12-11 16:37:21,747 INFO mic probe [Microphone (Logi C270 HD WebCam)] try2 rms=0.0002
+2026-12-11 16:37:22,917 INFO mic probe [Microphone (Logi C270 HD WebCam)] try3 rms=0.0005
+2026-12-11 16:37:24,091 INFO mic probe [Microphone (Logi C270 HD WebCam)] try4 rms=0.0000
+2026-12-11 16:37:24,313 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-12-11 16:37:24,318 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-11 16:37:24,318 WARNING no LIVE mic among candidates
+2026-12-11 16:37:25,316 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0018
+2026-12-11 16:37:25,334 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-12-11 16:37:25,334 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-11 16:37:25,334 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0018, sr 44100)
+2026-12-11 16:37:33,495 INFO recording done: rms=0.0002 peak=0.0136 dur=8.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 16:37:34,449 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0045
+2026-12-11 16:37:34,462 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-12-11 16:37:34,464 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-11 16:37:34,464 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0045, sr 44100)
+2026-12-11 16:37:37,445 INFO recording done: rms=0.0003 peak=0.0144 dur=2.9s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 16:37:40,345 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0018
+2026-12-11 16:37:40,357 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'Failed to create capture pin: sr=48000,ch=1,bits=8,align=1' [Windows WDM-KS error -9996]
+2026-12-11 16:37:40,357 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-11 16:37:40,357 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0018, sr 44100)
+2026-12-11 16:37:48,531 INFO recording done: rms=0.0068 peak=0.0455 dur=8.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 16:37:50,016 INFO stt ok: lang=bn text='আমি চাই তুমি এটাকে পূর্ণাঙ্গ একটি অ্যাপসে পরিণত করো। আমি এটা আমার কম্পিউটারে ইন্সটল করে'
+2026-12-11 16:37:57,275 INFO recording done: rms=0.0060 peak=0.0757 dur=4.5s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 16:37:57,556 INFO stt ok: lang=bn text='আমি আমার কাজ করবো।'
+2026-12-11 16:38:22,508 INFO recording done: rms=0.0082 peak=0.0939 dur=21.9s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 16:38:23,266 INFO stt ok: lang=bn text='আরেকটা বিষয় খুবই গুরুত্বপূর্ণ সেটা হলো যে এই অ্যাপসে আরও কোনো আধুনিক কোনো ফিচার দেওয়ার প্রয়োজন আছে কিনা বা এটাকে আরও '
+2026-12-11 16:40:08,353 INFO recording done: rms=0.0066 peak=0.0821 dur=41.5s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 16:40:08,362 INFO sarvam long audio (41.5s) -> 2 chunks
+2026-12-11 16:40:09,091 INFO sarvam chunk 1/2 done (22.8s)
+2026-12-11 16:40:09,795 INFO sarvam chunk 2/2 done (18.8s)
+2026-12-11 16:40:09,795 INFO stt ok: lang=bn text='আমি চাই তুমি সম্পূর্ণ একটি রিসার্চ করো এবং ডিপলি রিসার্চ হবে আর রিসার্চ করে বের করো যে বর্তমান সময়ে বাংলাদেশে এবং বহির্'
+2026-12-11 17:30:24,270 INFO recording done: rms=0.0070 peak=0.0811 dur=36.0s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 17:30:24,276 INFO sarvam long audio (36.0s) -> 2 chunks
+2026-12-11 17:30:43,607 WARNING stt network attempt 1/3 failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-11 17:30:44,609 INFO sarvam long audio (36.0s) -> 2 chunks
+2026-12-11 17:30:46,198 INFO sarvam chunk 1/2 done (22.3s)
+2026-12-11 17:30:46,701 INFO sarvam chunk 2/2 done (13.7s)
+2026-12-11 17:30:46,701 INFO stt ok: lang=bn text='তোমার কাছে আমার প্রশ্ন হলো তুমি এখন আমাকে বলো যে তোমার ভিতরে কি কি ধরনের স্কিল এবং এমসিপি রয়েছে এবং তুমি আমাকে অনেস্টলি'
+2026-12-11 18:05:46,018 INFO recording done: rms=0.0057 peak=0.0627 dur=8.1s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 18:06:05,308 WARNING stt network attempt 1/3 failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-11 18:06:07,726 INFO stt ok: lang=bn text='আচ্ছা তুমি আমাকে বলো যে আসলে তুমি ভালো করে রিসার্চ করে দেখো তো'
+2026-12-11 18:08:50,654 INFO recording done: rms=0.0072 peak=0.0882 dur=25.7s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 18:08:51,463 INFO stt ok: lang=bn text='এর ভিতরে আমি আমার অ্যাপস সংযুক্ত করতে পারব কিনা মানে যে অ্যাপসগুলো আমি তৈরি করছি এবং এতে যে ফ্রি যে 1 মাসের জন্য রয়েছে '
+2026-12-11 18:44:54,913 INFO recording done: rms=0.0066 peak=0.0866 dur=27.0s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 18:45:14,264 WARNING stt network attempt 1/3 failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-11 18:45:16,976 INFO stt ok: lang=bn text='আমি আসলে এটা নিজের ব্যক্তিগত ব্যবহারের জন্য ব্যবহার করতে চাচ্ছি আর যেটা যেটা সঠিকভাবে বাংলা এবং ইংরেজি শুনে সঠিকভাবে লিখ'
+2026-12-11 19:02:39,987 INFO recording done: rms=0.0065 peak=0.0654 dur=3.3s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 19:02:40,289 INFO stt ok: lang=bn text='এর কাজ শুরু করো।'
+2026-12-11 19:07:17,963 INFO recording done: rms=0.0134 peak=0.1320 dur=6.0s dev=Microphone (Logi C270 HD WebCam) sr=44100
+2026-12-11 19:07:18,343 INFO stt ok: lang=bn text='হ্যাঁ, পরবর্তী ধাপে চলো কাজটা সম্পূর্ণ করি।'
+2026-12-11 20:32:58,637 INFO stopped
+2026-12-15 12:33:41,250 INFO === Voice Typing 1.1.0 starting (pid 24520) ===
+2026-12-15 12:34:55,080 INFO === Voice Typing 1.1.0 starting (pid 15076) ===
+2026-12-15 12:34:55,761 ERROR tray icon failed
+Traceback (most recent call last):
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 2428, in main
+    tray = TrayIcon(cfg, worker, ui)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 1811, in __init__
+    self._build()
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 1857, in _build
+    _TrayItem(lab, lambda icon, item, v=val: ui.post(lambda: ui._set_lang(v)),
+    ^^^^^^^^^
+NameError: name '_TrayItem' is not defined
+2026-12-15 12:34:56,546 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0037
+2026-12-15 12:34:56,576 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-12-15 12:34:56,577 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-15 12:34:56,577 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0037, sr 44100)
+2026-12-15 12:35:39,994 INFO === Voice Typing 1.1.0 starting (pid 4960) ===
+2026-12-15 12:35:40,263 ERROR tray icon failed
+Traceback (most recent call last):
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 2429, in main
+    tray = TrayIcon(cfg, worker, ui)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 1812, in __init__
+    self._build()
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\voice_typer.py", line 1858, in _build
+    _TrayItem(lab, lambda icon, item, v=val: ui.post(lambda: ui._set_lang(v)),
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\pystray\_base.py", line 444, in __init__
+    self._action = self._assert_action(action)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHEIKH\Downloads\voice-typing\voice-typing\.venv\Lib\site-packages\pystray\_base.py", line 561, in _assert_action
+    raise ValueError(action)
+ValueError: <function TrayIcon._build.<locals>.<lambda> at 0x000001C8EAB46020>
+2026-12-15 12:35:41,100 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0023
+2026-12-15 12:35:41,129 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-12-15 12:35:41,131 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-15 12:35:41,131 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0023, sr 44100)
+2026-12-15 12:37:21,553 INFO === Voice Typing 1.1.0 starting (pid 19040) ===
+2026-12-15 12:37:22,620 INFO mic probe [Microphone (Logi C270 HD WebCam)] try1 rms=0.0029
+2026-12-15 12:37:22,644 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error starting stream: Unanticipated host error [PaErrorCode -9999]: 'WdmSyncIoctl: DeviceIoControl GLE = 0x00000490 (prop_set = {8C134960-51AD-11CF-878A-94F801C10000}, prop_id = 10)' [Windows WDM-KS error 0]
+2026-12-15 12:37:22,645 WARNING mic probe fail [Microphone (Logi C270 HD WebCam)]: Error opening InputStream: Invalid device [PaErrorCode -9996]
+2026-12-15 12:37:22,645 INFO mic selected: Microphone (Logi C270 HD WebCam) (rms 0.0029, sr 44100)
+2026-12-15 12:38:06,514 INFO === Voice Typing 1.1.0 starting (pid 19568) ===
+2026-12-15 12:38:12,791 INFO stopped

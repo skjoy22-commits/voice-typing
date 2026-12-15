@@ -1,0 +1,27 @@
+{
+  "engine": "sarvam",
+  "sarvam_api_key": "sk_0h9ennw9_aMr1IhkQxaXOWxNyVm845kXt",
+  "sarvam_model": "saarika:v2.5",
+  "groq_api_key": "",
+  "groq_model": "whisper-large-v3",
+  "openai_api_key": "",
+  "openai_model": "gpt-4o-mini-transcribe",
+  "local_model": "small",
+  "google_lang_bn": "bn-BD",
+  "language_mode": "bn",
+  "hotkey_toggle": "<ctrl>+<alt>+<space>",
+  "hotkey_language": "<ctrl>+<alt>+b",
+  "hotkey_cancel": "<esc>",
+  "output_mode": "type",
+  "auto_stop": true,
+  "auto_stop_silence_ms": 2000,
+  "max_record_seconds": 120,
+  "input_device": "Microphone (Logi C270 HD WebCam)",
+  "beep": true,
+  "ui_language": "bn",
+  "ui_font": "Nirmala UI",
+  "window_pos": [
+    127,
+    706
+  ]
+}

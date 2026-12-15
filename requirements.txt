@@ -1,0 +1,7 @@
+numpy>=1.26
+sounddevice>=0.4.6
+soundfile>=0.12.1
+pynput>=1.7.6
+requests>=2.31
+pillow>=10.0
+pystray>=0.19
